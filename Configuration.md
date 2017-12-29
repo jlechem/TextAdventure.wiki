@@ -1,0 +1,1 @@
+This page will document how the config.xml file should be configured in order for the game engine to work.
