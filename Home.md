@@ -1,1 +1,1 @@
-Welcome to the TextAdventure wiki!
+Welcome to TextAdventure. TextAdventure is what it sounds like, one of those old school text only games where you could have an adventure without any graphics. It uses a config.xml file to load data about the rooms, player, items, start locations, etc. It then uses a custom ANTLR grammar and parser to take input from the user and convert it to the appropriate command and prints the result.
