@@ -1,0 +1,1 @@
+This is a list of all the commands in the game and what they can do.
